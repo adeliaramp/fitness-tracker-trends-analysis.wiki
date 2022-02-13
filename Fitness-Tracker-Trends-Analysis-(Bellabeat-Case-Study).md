@@ -1346,35 +1346,35 @@ options(repr.plot.width = 14, repr.plot.height = 10)
 
 ## Act Phase
 
-### Answers for the Question of Analysis
+### 1. Answers for the Question of Analysis
 
 **a) What are some trends in smart device usage?**
-The FitBit data set confirms that not all users fully utilize the functions of their devices/trackers. All 33 unique IDs used the step count function. 24/33 unique IDs used the sleep tracking function. 14/33 unique IDs used the heart-rate tracking. 8/33 unique IDs used their devices to track their weight. WIth the exception of the step count function, all other functions were used irregularly throughout the data tracking period. Hence, their omission from the analysis. [A survey by CCS Insight](https://www.ccsinsight.com/press/company-news/1957-clear-marketing-needed-to-drive-sales-of-smartwatches-and-fitness-trackers/) shed more light on this.
+The FitBit data set confirms that not all users fully utilize the functions of their devices/trackers. All 33 unique IDs used the step count function. 24/33 unique IDs used the sleep tracking function. 14/33 unique IDs used the heart-rate tracking. 8/33 unique IDs used their devices to track their weight. With the exception of the step count function, all other functions were used irregularly throughout the data tracking period. Hence, their omission from the analysis. [A survey by CCS Insight](https://www.ccsinsight.com/press/company-news/1957-clear-marketing-needed-to-drive-sales-of-smartwatches-and-fitness-trackers/) shed more light on this.
 
 **b) High Use Group**
-This group consists of 24 users or 73% of the total sample size, and wears the device regularly between 22-31 days. This is the most active group, and also the most varied in the types of exercises carried out. Varying from light, to moderate and vigorous forms of exercises. They spent the most time amongst all other groups being active, with a few outliers observed to complete full marathons over the weekends (26 miles) They stick to routine with their activities as well as have sufficient sleep.
-On average, they spend 21.2% of their daily minutes being active (lightly, moderately and vigorously active). Taking part in 35-40 mins of moderate to vigorous physical activities (MVPA) minutes daily. Amounting to 240-280 MPVA minutes per week, well above the recommended 150 MVPA minutes.
-Amongst all other groups, they have the highest and also the widest range in calorie burned and steps taken. Suggesting users are varied in the ways that they are active.
+This group consists of 24 users or 73% of the total sample size and wears the device regularly between 22-31 days. This is the most active group, and also the most varied in the types of exercises carried out. Varying from light to moderate and vigorous forms of exercise. They spent the most time amongst all other groups being active, with a few outliers observed to complete full marathons over the weekends (26 miles) They stick to a routine with their activities as well as have sufficient sleep.
+On average, they spend 21.2% of their daily minutes being active (lightly, moderately, and vigorously active). Taking part in 35-40 mins of moderate to vigorous physical activities (MVPA) minutes daily. Amounting to 240-280 MPVA minutes per week, well above the recommended 150 MVPA minutes.
+Amongst all other groups, they have the highest and also the widest range in calories burned and steps are taken. Suggesting users are varied in the ways that they are active.
 They are consistently active throughout the week with little significant difference in activity minutes between weekdays and weekends, signifying a habitual exercise routine.
 
 **c) Moderate Use Group**
-This group consists of 7 users or 21% of the total sample size, and wears the device between 15 - 21 days. Users in this group are less active and walk fewer steps compared to the ‘High Use’ group over the weekdays but active during the weekends, between 08:00AM to 1:00PM.
+This group consists of 7 users or 21% of the total sample size and wears the device between 15 - 21 days. Users in this group are less active and walk fewer steps compared to the ‘High Use’ group over the weekdays but are active during the weekends, between 08:00 AM to 1:00 PM.
 While significantly less active than the ‘High Use’ group, they also stick to their routine and are able to have sufficient sleep.
-On average, they spend 10.7% of their daily minutes being active (lightly, moderately and vigorously active), more notably on Wednesdays and Saturdays.
+On average, they spend 10.7% of their daily minutes being active (lightly, moderately, and vigorously active), more notably on Wednesdays and Saturdays.
 
 **d) Low Use Group**
-This group consists of only 2 users or 6% of the sample size, too small to provide any meaningful analysis. Much of the trends are skewed away from any recognizable patterns. With this in mind, this group displays the lowest average distance and steps taken. However a higher average intensity and calories burnt compared to the ‘Moderate Use’ group. Having much more active periods between 2:00PM to 10:00PM compared to moderate users. It is worth nothing that one participant in this group does enjoy his/her Saturday nights and well into the early hours of Sunday mornings (1:00AM - 3:00AM).
+This group consists of only 2 users or 6% of the sample size, too small to provide any meaningful analysis. Much of the trends are skewed away from any recognizable patterns. With this in mind, this group displays the lowest average distance and steps taken. However, higher average intensity and calories burnt compared to the ‘Moderate Use’ group. Having much more active periods between 2:00 PM to 10:00 PM compared to moderate users. It is worth noting that one participant in this group does enjoy his/her Saturday nights and well into the early hours of Sunday mornings (1:00 AM - 3:00 AM).
 
 **e) Data Gaps** 
-It is worth nothing that the analysis would be much improved with the inclusion of crucial data such as location, gender, ethnicity, labelling of types of physical activities, weather. The exclusion of gender is especially egregious considering the nature of the product sold, especially where women are incredibly underrepresented in sports science.
+It is worth noting that the analysis would be much improved with the inclusion of crucial data such as location, gender, ethnicity, labeling of types of physical activities, weather. The exclusion of gender is especially egregious considering the nature of the product sold, especially where women are incredibly underrepresented in sports science.
 
-### Recommendations
+### 2. Recommendations
 Bellabeat's mission is to empower women by providing them with the data to discover themselves.
 
 **1) *"More than just a sports tracker"***
-Users need to understand that to get more out of the device, frequent use would facilitate better data collection that can help bring more insights and actionable recommendations. More research must be done to understand why they 'Lower' and 'Moderate Use' groups are not wearing their devices more often. One such conclusion could point at the users perception that the devices are only useful when worn during excercise or physical activities. 
+Users need to understand that to get more out of the device, frequent use would facilitate better data collection that can help bring more insights and actionable recommendations. More research must be done to understand why the 'Lower' and 'Moderate Use' groups are not wearing their devices more often. One such conclusion could point at the users' perception that the devices are only useful when worn during exercise or physical activities. 
 Marketing could focus on how the coupling of the 'wellness' and 'sports' elements can help bring a more holistic understanding of their wellness and lifestyle habits.
-Product designers could focus on gamifying features to encourage more frequent use in the devices. Having smoother app to devices integration and syncing will help facilitate this. Like how GoPro differentiates themselves from the rest of the pack by having a comprehensive and user friendly app design.
+Product designers could focus on gamifying features to encourage more frequent use of the devices. Having a smoother app to devices integration and syncing will help facilitate this. Like how GoPro differentiates itself from the rest of the pack by having a comprehensive and user-friendly app design.
 
 **2) Socialization Features**
 With data obtained from hourly and daily metrics. Users can be engaged further by receiving prompts on how they are doing at the point of the day or week when compared to others in their age/location/gender group.
@@ -1385,7 +1385,7 @@ Congratulating users on meeting their targets or encouraging them to go the extr
 - Rest up! A good recovery is just as important as a good run.
 
 **3) Expanding device line-up**
-Most of Bellabeat's products are devices operate discretely without a screen. Most information have to be viewed directly from the app and not from the devices itself. A whopping 94% of users (Moderate & High Users) wear their devices more than 15 days in a month. They would wear their devices throughout the day as well as their during their workouts. This presents an opportunity for Bellabeat to introduce a new line of smartwatches with touch screens focused on 'every day' wear. Together with their focus on women-centric products, this choice seems obvious in differentiating them from the rest of the pack.
+Most of Bellabeat's products are devices that operate discretely without a screen. Most information has to be viewed directly from the app and not from the device itself. A whopping 94% of users (Moderate & High Users) wear their devices more than 15 days a month. They would wear their devices throughout the day as well as during their workouts. This presents an opportunity for Bellabeat to introduce a new line of smartwatches with touch screens focused on 'everyday' wear. Together with their focus on women-centric products, this choice seems obvious in differentiating them from the rest of the pack.
 
 **4) More inclusive studies needed**
-Insights on women's health and wellness were not represented in this study. Data on how women use these devices and compared to men can reveal crucial insights for Bellabeat, especially on features such as menstrual health.
+Insights on women's health and wellness were not represented in this study. Data on how women use these devices and compare to men can reveal crucial insights for Bellabeat, especially on features such as menstrual health.
